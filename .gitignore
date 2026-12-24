@@ -1,0 +1,14 @@
+# Veri ve loglar git'e eklenmez (yol haritası, depo yapısı)
+data/stage1_train/
+runs/
+cache/
+
+# Yeniden üretilebilir inceleme görselleri (python scripts/make_splits.py)
+data/modality_review/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/

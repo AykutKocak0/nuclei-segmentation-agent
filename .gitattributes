@@ -1,0 +1,9 @@
+# Metin dosyaları depoda LF olarak saklanır (Windows / Mac farkı diff üretmesin)
+* text=auto eol=lf
+
+# Binary dosyalar
+*.npy binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.pdf binary

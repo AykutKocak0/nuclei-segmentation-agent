@@ -1,0 +1,14 @@
+system,subset,fix,n,n_better,n_worse,mean_diff
+agent,bf,merge_fix,2,2,0,0.063474491
+agent,fluo,merge_fix,21,9,12,-0.01727003323809524
+agent,fluo,mixed,1,0,1,-0.065001625
+agent,fluo,split_fix,11,11,0,0.1286050880909091
+agent,he,merge_fix,4,4,0,0.06024738125
+agent,he,split_fix,11,6,5,0.023614614181818185
+agent_statsonly,fluo,lower_threshold,5,2,3,0.006032029600000001
+agent_statsonly,fluo,merge_fix,9,5,4,0.020396661444444443
+agent_statsonly,fluo,mixed,7,5,2,0.04059873628571429
+agent_statsonly,fluo,split_fix,12,12,0,0.116113924
+agent_statsonly,he,lower_threshold,2,2,0,0.032717460500000003
+agent_statsonly,he,mixed,3,3,0,0.03327715033333333
+agent_statsonly,he,split_fix,2,2,0,0.0116787415
